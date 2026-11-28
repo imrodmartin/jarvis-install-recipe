@@ -7,11 +7,12 @@
     "require": {
         "php": ">=8.3",
         "drupal/jarvis": "^4.4.3",
-        "imrodmartin/jarvis-modules": "^2.3.3",
+        "imrodmartin/jarvis-modules": "^2.3.7",
         "drupal/canvas": "^1.8",
         "drupal/crop": "^2.6",
         "drupal/focal_point": "^2.1",
         "drupal/linkit": "^7.0",
-        "drupal/twig_tweak": "^3.4"
+        "drupal/twig_tweak": "^3.4",
+        "drupal/scheduler": "^2.3"
     }
 }
