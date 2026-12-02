@@ -13,6 +13,7 @@
         "drupal/focal_point": "^2.1",
         "drupal/linkit": "^7.0",
         "drupal/twig_tweak": "^3.4",
-        "drupal/scheduler": "^2.3"
+        "drupal/scheduler": "^2.3",
+        "drupal/metatag": "^2.2"
     }
 }
