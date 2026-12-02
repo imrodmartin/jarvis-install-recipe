@@ -6,8 +6,8 @@
     "homepage": "https://github.com/imrodmartin/jarvis-bootstrap-recipe",
     "require": {
         "php": ">=8.3",
-        "drupal/jarvis": "^4.4.3",
-        "imrodmartin/jarvis-modules": "^2.3.7",
+        "drupal/jarvis": "^4.4.4",
+        "imrodmartin/jarvis-modules": "^2.3.8",
         "drupal/canvas": "^1.8",
         "drupal/crop": "^2.6",
         "drupal/focal_point": "^2.1",
